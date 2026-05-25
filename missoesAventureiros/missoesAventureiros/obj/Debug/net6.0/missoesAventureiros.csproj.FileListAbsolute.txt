@@ -1,0 +1,5 @@
+C:\Users\unisanta\source\repos\missoesAventureiros\missoesAventureiros\obj\Debug\net6.0\missoesAventureiros.csproj.AssemblyReference.cache
+C:\Users\unisanta\source\repos\missoesAventureiros\missoesAventureiros\obj\Debug\net6.0\missoesAventureiros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\unisanta\source\repos\missoesAventureiros\missoesAventureiros\obj\Debug\net6.0\missoesAventureiros.AssemblyInfoInputs.cache
+C:\Users\unisanta\source\repos\missoesAventureiros\missoesAventureiros\obj\Debug\net6.0\missoesAventureiros.AssemblyInfo.cs
+C:\Users\unisanta\source\repos\missoesAventureiros\missoesAventureiros\obj\Debug\net6.0\missoesAventureiros.csproj.CoreCompileInputs.cache

@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Computaria\\Projetos C#\\missoesAventureiros\\missoesAventureiros\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A494170C-687A-4F2B-9CFE-1B7A4DB893EB}|missoesAventureiros\\missoesAventureiros.csproj|c:\\computaria\\projetos c#\\missoesaventureiros\\missoesaventureiros\\missoesaventureiros\\missaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A494170C-687A-4F2B-9CFE-1B7A4DB893EB}|missoesAventureiros\\missoesAventureiros.csproj|solutionrelative:missoesaventureiros\\missaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A494170C-687A-4F2B-9CFE-1B7A4DB893EB}|missoesAventureiros\\missoesAventureiros.csproj|c:\\computaria\\projetos c#\\missoesaventureiros\\missoesaventureiros\\missoesaventureiros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A494170C-687A-4F2B-9CFE-1B7A4DB893EB}|missoesAventureiros\\missoesAventureiros.csproj|solutionrelative:missoesaventureiros\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A494170C-687A-4F2B-9CFE-1B7A4DB893EB}|missoesAventureiros\\missoesAventureiros.csproj|c:\\computaria\\projetos c#\\missoesaventureiros\\missoesaventureiros\\missoesaventureiros\\models\\missao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A494170C-687A-4F2B-9CFE-1B7A4DB893EB}|missoesAventureiros\\missoesAventureiros.csproj|solutionrelative:missoesaventureiros\\models\\missao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Missao.cs",
+              "DocumentMoniker": "C:\\Computaria\\Projetos C#\\missoesAventureiros\\missoesAventureiros\\missoesAventureiros\\Models\\Missao.cs",
+              "RelativeDocumentMoniker": "missoesAventureiros\\Models\\Missao.cs",
+              "ToolTip": "C:\\Computaria\\Projetos C#\\missoesAventureiros\\missoesAventureiros\\missoesAventureiros\\Models\\Missao.cs",
+              "RelativeToolTip": "missoesAventureiros\\Models\\Missao.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T03:36:26.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "missaoRepository.cs",
+              "DocumentMoniker": "C:\\Computaria\\Projetos C#\\missoesAventureiros\\missoesAventureiros\\missoesAventureiros\\missaoRepository.cs",
+              "RelativeDocumentMoniker": "missoesAventureiros\\missaoRepository.cs",
+              "ToolTip": "C:\\Computaria\\Projetos C#\\missoesAventureiros\\missoesAventureiros\\missoesAventureiros\\missaoRepository.cs",
+              "RelativeToolTip": "missoesAventureiros\\missaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T03:36:26.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Computaria\\Projetos C#\\missoesAventureiros\\missoesAventureiros\\missoesAventureiros\\Program.cs",
+              "RelativeDocumentMoniker": "missoesAventureiros\\Program.cs",
+              "ToolTip": "C:\\Computaria\\Projetos C#\\missoesAventureiros\\missoesAventureiros\\missoesAventureiros\\Program.cs",
+              "RelativeToolTip": "missoesAventureiros\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T03:36:26.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -6,8 +6,7 @@ namespace missoesAventureiros.Repositories
 {
     public class MissaoRepository
     {
-        private string connString =
-            "Host = aws-1-sa-east-1.pooler.supabase.com;Port=6543;Database=postgres;Username=postgres.lqduuusgxyeubnjscefh;Password=1234";
+        private string connString = Environment.GetEnvironmentVariable("DB_STRING");
 
         // Opção 1: Inserir  Missao Única
         public void Inserir(Missao m)
